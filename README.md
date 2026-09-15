@@ -172,7 +172,7 @@ M-VaxSentXAI provides a practical and extensible vaccine sentiment analysis syst
 
 ---
 
-# STEP 36 — Final Check Commands
+#  Final Check Commands
 
 Run these:
 
